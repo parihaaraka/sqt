@@ -24,7 +24,7 @@ select
 	s.prefix "name",
 	null id,
 	'layers-small.png' icon,
-	'1' || prefix sort1 --
+	'1' || prefix sort1
 from s
 union all
 select
@@ -34,3 +34,11 @@ select
 	null id,
 	null icon,
 	'2' sort1
+union all
+select
+	'extensions' node_type,
+	'<i>Extensions</i>' ui_name,
+	null "name",
+	null id,
+	'sd-memory-card.png' icon,
+	'z' sort1
